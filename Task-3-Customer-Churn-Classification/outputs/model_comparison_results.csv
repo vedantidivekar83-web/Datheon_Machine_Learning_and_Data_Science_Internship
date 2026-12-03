@@ -1,0 +1,5 @@
+Model Name,Balancing Method,Best Hyperparameters,Mean CV ROC-AUC,CV Std Dev,Training Duration (s)
+Random Forest,class_weight='balanced',"{'n_estimators': 300, 'min_samples_split': 5, 'min_samples_leaf': 1, 'max_depth': 10}",0.8441,0.009,35.4
+XGBoost,scale_pos_weight=2.77,"{'subsample': 1.0, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.03, 'colsample_bytree': 1.0}",0.8478,0.0109,12.6
+Random Forest,SMOTE Oversampling,"{'n_estimators': 300, 'min_samples_split': 2, 'min_samples_leaf': 2, 'max_depth': 10}",0.8412,0.0074,49.1
+XGBoost,SMOTE Oversampling,"{'subsample': 1.0, 'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.03, 'colsample_bytree': 1.0}",0.8457,0.0109,17.7

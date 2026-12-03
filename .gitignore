@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Environments & Virtual Envs
+.env
+.venv
+env/
+venv/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Temporary scratch files and logs
+scratch/
+*.log
+*.tmp
+*.temp

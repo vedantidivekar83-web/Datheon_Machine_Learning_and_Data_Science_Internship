@@ -1,0 +1,14 @@
+Metric,Value,Description
+Accuracy,0.7473,Overall proportion of correct classifications
+Precision,0.5154,Proportion of predicted churners who actually churned
+Recall,0.8048,Proportion of actual churners successfully identified
+Specificity,0.7266,Proportion of retained customers correctly identified
+F1-Score,0.6284,Harmonic mean of precision and recall
+ROC-AUC,0.8451,Area under ROC curve across all thresholds
+PR-AUC,0.6613,Average precision across recall thresholds
+True Negatives (TN),752.0,Retained customers correctly classified as retained
+False Positives (FP),283.0,Retained customers incorrectly flagged as churners
+False Negatives (FN),73.0,Actual churners missed by the model
+True Positives (TP),301.0,Actual churners successfully flagged
+CV ROC-AUC (Step 4),0.8478,Mean 5-fold cross-validation ROC-AUC
+Test ROC-AUC Delta,-0.0027,Difference between Holdout Test and CV ROC-AUC
